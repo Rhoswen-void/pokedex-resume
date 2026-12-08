@@ -11,4 +11,8 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Put your photo next to `app.py` as `photo.jpg`. All the content (skills, moves, links) lives in the dictionaries at the top of `app.py`.
+Put your photo next to `app.py` as `photo.png` as well as `silhouette.png`. All the content (skills, moves, links) lives in the dictionaries at the top of `app.py`.
+
+## Deployment
+> Deployed using share.streamlit.io on **STREAMLIT CLOUD**
+> Link: https://rhoswen-pokedex-resume.streamlit.app/
