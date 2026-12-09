@@ -40,6 +40,13 @@ MOVES = [
         },
     },
     {
+        "name": "Alarm Clock Application",
+        "desc": "Python alarm clock that takes a time from the user and plays audio when that time is reached. "
+                "Uses datetime and time for tracking and pygame.mixer for playback.",
+        "stack": "Python, Pygame, Datetime",
+        "links": {"Source": "https://github.com/Rhoswen-void/Python-beginner-Projects/tree/main/Projects"},
+    },
+    {
         "name": "Hangman",
         "desc": "Terminal game that picks a random word from a tuple, validates input, and maps "
                 "wrong guesses (0 to 6) to ASCII art stages using a dictionary.",
@@ -94,7 +101,7 @@ STAGES = [
         "desc": "After my exams, I went deeper into Python: requests, OOP from YouTube, and a few "
                 "terminal projects. I also learned basic C++ and Git, and used Streamlit to build "
                 "a frontend since I already knew Python. Now I'm learning FastAPI and PostgreSQL "
-                "and working on my DSA concepts. Next up: NumPy, pandas, Matplotlib, pytest and "
+                "and practising problem solving. Next up: NumPy, pandas, Matplotlib, pytest and "
                 "PyTorch, then C++ for contests and competitive programming."
     },
 ]
@@ -132,7 +139,7 @@ with tab_entry:
         st.header(PROFILE["name"])
         st.markdown("".join(type_badge(t) for t in PROFILE["types"]), unsafe_allow_html=True)
         st.write("")
-        st.write(f"> {PROFILE["description"]}")
+        st.write(PROFILE["description"])
         st.write("> **Abilities:** " + ", ".join(PROFILE["abilities"]))
         st.write(f"> **Hidden ability:** {PROFILE['hidden_ability']}")
         st.write("> **Interests:** " + ", ".join(PROFILE["Interests"]))
